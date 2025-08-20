@@ -1,0 +1,69 @@
+# ABC Token Staking (Solana + Anchor)
+
+A simple staking program on Solana using Anchor.  
+It creates an **ABC token** and lets you stake, earn rewards, claim, and unstake.
+
+---
+
+## Setup
+
+### Install
+
+- [Rust](https://www.rust-lang.org/tools/install)
+- [Solana CLI](https://docs.solana.com/cli/install-solana-cli-tools)
+- [Anchor](https://book.anchor-lang.com/chapter_2/installation.html)
+- Node.js + Yarn/NPM
+
+Clone & install:
+
+git clone <your-repo-url>
+cd abc-staking
+yarn install
+
+Usage (Localnet)
+Start validator:
+
+solana-test-validator --reset
+
+Build + deploy program:
+anchor build
+anchor deploy
+
+Flow
+
+Create Mint
+anchor run create-mint
+
+Create Vault
+anchor run create-vault
+
+Init Pool A (10% APY)
+anchor run init-pools
+
+Init User Stake
+anchor run init-user-stake
+
+Stake
+anchor run stake
+
+Claim Rewards
+anchor run claim
+
+Unstake
+anchor run unstake
+
+Check Balances
+anchor run check-balances
+
+Notes
+Only Pool A (10% APY) is included (Pool B is optional in PDF).
+Tokens remain locked until lock period ends before unstaking.
+Rewards are calculated based on staking time.
+
+Tests
+Run full test suite:
+anchor test
+
+```
+
+```

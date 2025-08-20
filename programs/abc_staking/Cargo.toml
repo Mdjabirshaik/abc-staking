@@ -1,0 +1,34 @@
+[package]
+name = "abc_staking"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "abc_staking"
+
+[features]
+no-entrypoint = []
+idl-build = ["anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "0.31.1"
+anchor-spl  = { version = "0.31.1", features = ["token", "associated_token"] }
+
+[programs.localnet]
+abc_staking = "Cmpzyv9So1QUU4z5iUmDSgsbHr4dfYcJCYUfVHemPSJG"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "localnet"
+wallet = "/Users/mohammedjabirshaik/.config/solana/devnet.json"
+
+[scripts]
+create-mint  = "ts-node scripts/01_create_mint.ts"
+create-vault = "ts-node scripts/02_create_vault.ts"
+init-pools   = "ts-node scripts/03_init_pools.ts"
+stake        = "ts-node scripts/04_stake.ts"
+claim        = "ts-node scripts/05_claim.ts"
+unstake      = "ts-node scripts/06_unstake.ts"

@@ -1,0 +1,22 @@
+
+[programs.localnet]
+abc_staking = "Cmpzyv9So1QUU4z5iUmDSgsbHr4dfYcJCYUfVHemPSJG" 
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "localnet"
+wallet = "/Users/mohammedjabirshaik/.config/solana/devnet.json"
+
+[scripts]
+create-mint  = "ts-node scripts/01_create_mint.ts"
+create-vault = "ts-node scripts/02_create_vault.ts"
+init-pools   = "ts-node scripts/03_init_pools.ts"
+init-user-stake = "ts-node scripts/02_init_user_stake.ts"
+stake        = "ts-node scripts/04_stake.ts"
+claim        = "ts-node scripts/05_claim.ts"
+unstake      = "ts-node scripts/06_unstake.ts"
+init-pool-b = "ts-node scripts/03_init_pool_b.ts"
+check-balances ="ts-node scripts/07_check_balances.ts" 
+
